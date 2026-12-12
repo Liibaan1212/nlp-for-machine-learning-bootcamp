@@ -1,0 +1,50 @@
+{
+  "selection_rule": "Highest spam-class F1 on the held-out test set",
+  "winner": "Count + Linear SVM",
+  "train_size": 4128,
+  "test_size": 1032,
+  "random_state": 42,
+  "test_size_fraction": 0.2,
+  "comparison": [
+    {
+      "approach": "TF-IDF + Logistic Regression",
+      "accuracy": 0.9806201550387597,
+      "spam_precision": 0.9029850746268657,
+      "spam_recall": 0.9453125,
+      "spam_f1": 0.9236641221374046,
+      "macro_f1": 0.9562826715015547
+    },
+    {
+      "approach": "TF-IDF + Multinomial Naive Bayes",
+      "accuracy": 0.9757751937984496,
+      "spam_precision": 0.9904761904761905,
+      "spam_recall": 0.8125,
+      "spam_f1": 0.8927038626609443,
+      "macro_f1": 0.939525060767938
+    },
+    {
+      "approach": "Count + Linear SVM",
+      "accuracy": 0.9835271317829457,
+      "spam_precision": 0.9911504424778761,
+      "spam_recall": 0.875,
+      "spam_f1": 0.9294605809128631,
+      "macro_f1": 0.9600676464630141
+    }
+  ],
+  "preprocessing_comparison": [
+    {
+      "preprocessing": "No stopword removal",
+      "accuracy": 0.9786821705426356,
+      "spam_precision": 0.8955223880597015,
+      "spam_recall": 0.9375,
+      "spam_f1": 0.916030534351145
+    },
+    {
+      "preprocessing": "Stopword removal (negations retained)",
+      "accuracy": 0.9767441860465116,
+      "spam_precision": 0.8939393939393939,
+      "spam_recall": 0.921875,
+      "spam_f1": 0.9076923076923077
+    }
+  ]
+}
